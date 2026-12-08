@@ -1,33 +1,33 @@
 # api call for create submission
 ###
-POST http://127.0.0.1:8000/submissions/assessments/2/submit/
+POST http://127.0.0.1:8000/submissions/assessments/1/submit/
 Content-Type: application/json
-Authorization: Token b66c8cc1b604089d57754b234bed7a59b374ae30
+Authorization: Token 3e647301ad945f8b85b61facce7839c27f05ead3
 
 # api call for Admin list all student submissions
 ###
 GET http://127.0.0.1:8000/submissions/submit/
 Accept: application/json
-Authorization: Token 340f51512140d7392f8e3df3e183b5848849c5a6
+Authorization: Token 3e647301ad945f8b85b61facce7839c27f05ead3
 
 # api call for retrieve
 ###
-GET http://127.0.0.1:8000/submissions/submit/2/
+GET http://127.0.0.1:8000/submissions/submit/1/
 Accept: application/json
-Authorization: Token b66c8cc1b604089d57754b234bed7a59b374ae30
+Authorization: Token 84c82720bc632789df90c1aa45f0be5bfb3672fe
 
 
 # api call for view own submission status
 ###
 GET http://127.0.0.1:8000/submissions/submit/1/status/
 Accept: application/json
-Authorization: Token b66c8cc1b604089d57754b234bed7a59b374ae30
+Authorization: Token 3e647301ad945f8b85b61facce7839c27f05ead3
 
 # api call for Final submission of an assessment
 ###
 POST http://127.0.0.1:8000/submissions/submit/1/final/
 Content-Type: application/json
-Authorization: Token b66c8cc1b604089d57754b234bed7a59b374ae30
+Authorization: Token 3e647301ad945f8b85b61facce7839c27f05ead3
 
 # api call for Admin evaluate marks and feedback  
 ###
